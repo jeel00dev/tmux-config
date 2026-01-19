@@ -46,6 +46,7 @@
 | Vertical split    | `mod + V` |
 | Horizontal split  | `mod + H` |
 | Kill current pane | `mod + x` |
+| zoom the pane     | `mod + z` |
 
 ---
 
